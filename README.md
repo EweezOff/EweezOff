@@ -1,13 +1,15 @@
 ### Hi, I'm Eweez 👋
 
-Cybersecurity engineering student at CESI building toward offensive security. I learn by breaking things in my own homelab, then documenting what I find.
+Computer science engineering student at CESI, focused on cybersecurity. I learn by building and breaking things in my own homelab.
 
-- 🎯 Currently: pentesting practice on a self-hosted homelab (DVWA, Juice Shop) + PortSwigger Web Security Academy
+- 🎯 Currently: rebuilding my homelab as an automation server (n8n), after a pentesting phase on OWASP Juice Shop
+- 🔐 Practicing web security on PortSwigger Web Security Academy
+- 🤖 Getting into embedded systems and robotics with the ESP32-S3
 - 🏗️ Building **Skerr**, a micro-agency doing web design for local artisans/SMEs
 - 🤝 Former co-founder of **ADNSI**, refurbishing donated computers for underserved communities
 - 🧯 Volunteer firefighter (SPV)
 
-**Toolbox:** Kali Linux · Burp Suite · Docker · Debian · Python · Lua (Roblox)
+**Toolbox:** Kali Linux · Burp Suite · Docker · Debian · Python · Lua (Roblox) · SQL
 
 📫 Discord: `Eweez`
 
